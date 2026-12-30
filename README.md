@@ -17,7 +17,7 @@ Estudo Análise e Desenvolvimento de Sistemas na FATEC Indaiatuba. O que eu mais
 
 **Estágio em TI | IT internship, Agrivalle Brasil**
 
-Automações que tiram trabalho manual das áreas de negócio, ligando o SAP, o Microsoft e a LLM.
+Automações que tiram trabalho manual das áreas de negócio, ligando o SAP, Microsoft e LLMs.
 
 *Automations that remove manual work from business teams, connecting SAP S/4HANA, Microsoft 365 and AI.*
 
