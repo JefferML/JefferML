@@ -19,7 +19,7 @@ Estudo Análise e Desenvolvimento de Sistemas na FATEC Indaiatuba. O que eu mais
 
 Automações que tiram trabalho manual das áreas de negócio, ligando o SAP, Microsoft e LLMs.
 
-*Automations that remove manual work from business teams, connecting SAP S/4HANA, Microsoft 365 and AI.*
+*Automations that remove manual work from business teams, connecting SAP, Microsoft and LLMs.*
 
 - **Notas fiscais de serviço no SAP:** lê o documento, valida os dados, cria o registro e envia para aprovação.<br>*Service invoices in SAP: reads the document, validates the data, creates the record and sends it for approval.*
 - **Recebimento na portaria**: registra a chegada do caminhão, encontra o pedido de compra e avisa quem vai receber. Lê CNH e CRLV pela câmera.<br>*Gate receiving app: registers the truck, finds the purchase order and notifies the recipient. Reads driver and vehicle documents from the camera.*
