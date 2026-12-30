@@ -13,6 +13,19 @@ Estudo Análise e Desenvolvimento de Sistemas na FATEC Indaiatuba. O que eu mais
 
 *I'm a Systems Analysis and Development student at FATEC Indaiatuba, Brazil. What I enjoy most is studying a flow, finding the bottleneck, designing the solution and automating it.*
 
+## Experiência | Experience
+
+**Estágio em TI | IT internship, Agrivalle Brasil**
+
+Automações que tiram trabalho manual das áreas de negócio, ligando o SAP S/4HANA, o Microsoft 365 e a IA.
+
+*Automations that remove manual work from business teams, connecting SAP S/4HANA, Microsoft 365 and AI.*
+
+- **Notas fiscais de serviço no SAP:** lê o documento, valida os dados, cria o registro e envia para aprovação.<br>*Service invoices in SAP: reads the document, validates the data, creates the record and sends it for approval.*
+- **Recebimento na portaria**: registra a chegada do caminhão, encontra o pedido de compra e avisa quem vai receber. Lê CNH e CRLV pela câmera.<br>*Gate receiving app: registers the truck, finds the purchase order and notifies the recipient. Reads driver and vehicle documents from the camera.*
+- **PDF de pedido de compra:** o comprador digita o número e baixa o documento pronto, com os dados lidos do SAP.<br>*Purchase order PDF: the buyer types the number and downloads a ready document built from SAP data.*
+- **Cadastro de fornecedores em massa:** completa cadastros no SAP, confere o que gravou e gera relatório.<br>*Bulk supplier registration: completes records in SAP, checks what was saved and produces a report.*
+
 ## Stack
 
 **Linguagens | Languages**
@@ -25,7 +38,11 @@ Estudo Análise e Desenvolvimento de Sistemas na FATEC Indaiatuba. O que eu mais
 
 **Dados e infra | Data and infra**
 
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,linux,git,github&theme=dark" alt="PostgreSQL, SQLite, Docker, Linux, Git, GitHub" height="44">
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,linux,nginx,bash,git,github&theme=dark" alt="PostgreSQL, SQLite, Docker, Linux, Nginx, Bash, Git, GitHub" height="44">
+
+**Integrações | Integrations**
+
+SAP S/4HANA (OData), Microsoft Graph, Entra ID, Claude API
 
 ## Projeto em destaque | Featured project
 
