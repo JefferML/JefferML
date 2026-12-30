@@ -3,9 +3,29 @@
   <img alt="Jefferson Melo Lima. Automação de processos e software | Process automation and software." src="banner-claro.svg" width="100%">
 </picture>
 
-Analiso o fluxo, acho o gargalo e automatizo. Estudo Análise e Desenvolvimento de Sistemas na FATEC Indaiatuba.
+<p>
+  <a href="https://www.linkedin.com/in/jefferson-melo-lima/"><img src="https://img.shields.io/badge/LinkedIn-Jefferson_Melo_Lima-9d3a44?style=for-the-badge" alt="LinkedIn de Jefferson Melo Lima"></a>
+</p>
 
-*I study the flow, find the bottleneck and automate it. Systems Analysis and Development student at FATEC Indaiatuba, Brazil.*
+## Sobre mim | About me
+
+Estudo Análise e Desenvolvimento de Sistemas na FATEC Indaiatuba. O que eu mais gosto é de analisar um fluxo, achar o gargalo, desenhar a solução e automatizar.
+
+*I'm a Systems Analysis and Development student at FATEC Indaiatuba, Brazil. What I enjoy most is studying a flow, finding the bottleneck, designing the solution and automating it.*
+
+## Stack
+
+**Linguagens | Languages**
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,java,c,html,css&theme=dark" alt="Python, JavaScript, TypeScript, Java, C, HTML, CSS" height="44">
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=fastapi,htmx,opencv&theme=dark" alt="FastAPI, htmx, OpenCV" height="44">
+
+**Dados e infra | Data and infra**
+
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,linux,git,github&theme=dark" alt="PostgreSQL, SQLite, Docker, Linux, Git, GitHub" height="44">
 
 ## Projeto em destaque | Featured project
 
@@ -19,8 +39,9 @@ Analiso o fluxo, acho o gargalo e automatizo. Estudo Análise e Desenvolvimento 
 
 [**Abrir o site | Open the site**](https://atlas-de-bandeiras.jefferml.workers.dev) | [**Ver o código | See the code**](https://github.com/JefferML/atlasBandeira)
 
-## Ferramentas | Tools
+## Foco atual | Current focus
 
-| Linguagens \| Languages | Backend | Dados e infra \| Data and infra | Estudando \| Studying |
-|---|---|---|---|
-| Python, JavaScript, TypeScript, Java, C, HTML, CSS | FastAPI, Jinja, htmx, OpenCV | PostgreSQL, SQLite, Docker, Linux | SQL |
+- Automação de processos com Python | *Process automation with Python*
+- Reforçar SQL | *Getting better at SQL*
+- Começar Machine Learning | *Getting started with Machine Learning*
+- Melhorar o inglês | *Improving my English*
