@@ -1,9 +1,26 @@
-<img alt="Jefferson Melo Lima. Automação de processos e software | Process automation and software. Python. ADS, FATEC Indaiatuba." src="banner-escuro.svg" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-escuro.svg">
+  <img alt="Jefferson Melo Lima. Automação de processos e software | Process automation and software." src="banner-claro.svg" width="100%">
+</picture>
 
-<a href="https://atlas-de-bandeiras.jefferml.workers.dev"><img alt="Atlas de Bandeiras: quiz e atlas de 196 países e 58 territórios | flag quiz and atlas" src="estante.svg" width="100%"></a>
+Analiso o fluxo, acho o gargalo e automatizo. Estudo Análise e Desenvolvimento de Sistemas na FATEC Indaiatuba.
 
-<p align="center"><a href="https://atlas-de-bandeiras.jefferml.workers.dev">Abrir o Atlas | Open the Atlas</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/JefferML/atlasBandeira">Código | Code</a></p>
+*I study the flow, find the bottleneck and automate it. Systems Analysis and Development student at FATEC Indaiatuba, Brazil.*
 
-<img alt="Ferramentas | Tools: Python, JavaScript, TypeScript, Java, C, HTML, CSS, FastAPI, Jinja, htmx, OpenCV, PostgreSQL, SQLite, Docker, Linux. Estudando | studying: SQL" src="interesses.svg" width="100%">
+## Projeto em destaque | Featured project
 
-<p align="right"><sub>カビゴン</sub></p>
+### [Atlas de Bandeiras](https://atlas-de-bandeiras.jefferml.workers.dev)
+
+[![Atlas de Bandeiras em uso / Atlas de Bandeiras in action](https://raw.githubusercontent.com/JefferML/atlasBandeira/main/docs/atlas.gif)](https://atlas-de-bandeiras.jefferml.workers.dev)
+
+**PT:** quiz e atlas das bandeiras de 196 países e 58 territórios, com um ranking em que o servidor confere cada resposta. Usei IA para escrever o código: eu defini o que o projeto devia ser, testei cada versão e pedi as correções.
+
+**EN:** a flag quiz and atlas covering 196 countries and 58 territories, with a leaderboard where the server checks every answer. I used AI to write the code: I defined what the project should be, tested every version and asked for the fixes.
+
+[**Abrir o site | Open the site**](https://atlas-de-bandeiras.jefferml.workers.dev) | [**Ver o código | See the code**](https://github.com/JefferML/atlasBandeira)
+
+## Ferramentas | Tools
+
+| Linguagens \| Languages | Backend | Dados e infra \| Data and infra | Estudando \| Studying |
+|---|---|---|---|
+| Python, JavaScript, TypeScript, Java, C, HTML, CSS | FastAPI, Jinja, htmx, OpenCV | PostgreSQL, SQLite, Docker, Linux | SQL |
